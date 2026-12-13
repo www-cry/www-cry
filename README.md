@@ -35,8 +35,9 @@ Used frameworks/libraries yet:
  - Yes(Claude and Gemini)
 
 # Current future project ideas:
-* - Discord bot with LOL rank shaming in chat
-  - use Qt for some sort of music player or something similar to it(the lame idea)
+* - Discord bot with LOL rank shaming in chat >[DONE]
+  - use Qt for some sort of music player or something similar to it
+  - create a file finder in Rust
 
 # Get in touch with me
 
