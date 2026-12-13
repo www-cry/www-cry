@@ -4,10 +4,19 @@ Name's Ivan, a self-driven C++ developer who creates projects from time to time 
 
 # Current tech stack:
 
-Languane: C++\C
+Languane: 
+-С++(C++17 and C++20)
+-C
+-Python(3.14)
 
-
-Used frameworks yet: Qt(practiced that at uni), SFML(used for my first 2 projects), STL
+Used frameworks/libraries yet: 
+-Qt
+-SFML
+-discord.py
+-opgg.py
+-yt-dlp
+-FFMPEG
+-Deno
 
 # Education
 
